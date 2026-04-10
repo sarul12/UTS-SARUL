@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GoYuks — Travel Agency Premium</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER & NAV -->
+  <header class="site-header" id="top">
+    <nav class="navbar">
+      <a href="#top" class="logo">GoYuks</a>
+      <ul class="nav-links">
+        <li><a href="#paket">Paket Wisata</a></li>
+        <li><a href="#pesan">Pemesanan</a></li>
+        <li><a href="#destinasi">Destinasi</a></li>
+        <li><a href="#footer">Kontak</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">&#9776;</button>
+    </nav>
+    <ul class="nav-mobile" id="navMobile">
+      <li><a href="#paket" class="nav-mobile-link">Paket Wisata</a></li>
+      <li><a href="#pesan" class="nav-mobile-link">Pemesanan</a></li>
+      <li><a href="#destinasi" class="nav-mobile-link">Destinasi</a></li>
+      <li><a href="#footer" class="nav-mobile-link">Kontak</a></li>
+    </ul>
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <p class="hero-label">Perjalanan Kelas Dunia</p>
+        <h1 class="hero-title">Jelajahi Dunia<br/>dengan Elegan</h1>
+        <p class="hero-sub">Kami merancang setiap perjalanan sebagai pengalaman yang tak terlupakan — dari destinasi tersembunyi hingga resort eksklusif.</p>
+        <div class="hero-actions">
+          <a href="#paket" class="btn btn-gold">Lihat Paket</a>
+          <a href="#pesan" class="btn btn-outline">Pesan Sekarang</a>
+        </div>
+      </div>
+      <div class="hero-scroll-hint">&#8595; Scroll</div>
+    </section>
+
+    <!-- PAKET WISATA -->
+    <section class="paket-section" id="paket">
+      <div class="section-header">
+        <span class="section-tag">Pilihan Terbaik</span>
+        <h2 class="section-title">Paket Wisata Unggulan</h2>
+        <p class="section-desc">Setiap paket dirancang untuk memberikan pengalaman perjalanan yang sempurna dan berkesan.</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&q=80')">
+            <span class="card-badge">Populer</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Bali, Indonesia</span>
+            <h3 class="card-title">Pesona Bali Eksklusif</h3>
+            <p class="card-desc">7 hari 6 malam menikmati villa premium, spa tradisional, dan sunset di Uluwatu.</p>
+            <div class="card-footer">
+              <span class="card-price">Rp 8.500.000</span>
+              <a href="#pesan" class="btn btn-sm">Pesan</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1542051841857-5f90071e7989?w=600&q=80')">
+            <span class="card-badge">Baru</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Tokyo, Jepang</span>
+            <h3 class="card-title">Sakura Tokyo Journey</h3>
+            <p class="card-desc">10 hari menjelajahi Tokyo, Kyoto, dan Osaka saat musim sakura bermekaran.</p>
+            <div class="card-footer">
+              <span class="card-price">Rp 18.900.000</span>
+              <a href="#pesan" class="btn btn-sm">Pesan</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80')">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Swiss, Eropa</span>
+            <h3 class="card-title">Swiss Alpine Luxury</h3>
+            <p class="card-desc">12 hari merasakan pesona pegunungan Alpen dengan akomodasi chalet mewah.</p>
+            <div class="card-footer">
+              <span class="card-price">Rp 35.000.000</span>
+              <a href="#pesan" class="btn btn-sm">Pesan</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- FORM PEMESANAN -->
+    <section class="form-section" id="pesan">
+      <div class="section-header">
+        <span class="section-tag">Reservasi</span>
+        <h2 class="section-title">Pesan Paket Wisata</h2>
+        <p class="section-desc">Isi formulir di bawah dan tim kami akan menghubungi Anda dalam 24 jam.</p>
+      </div>
+      <form class="booking-form" id="bookingForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nama">Nama Lengkap</label>
+            <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap Anda" required minlength="3" />
+            <span class="error-msg" id="err-nama"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Alamat Email</label>
+            <input type="email" id="email" name="email" placeholder="nama@email.com" required />
+            <span class="error-msg" id="err-email"></span>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="telepon">Nomor Telepon</label>
+            <input type="number" id="telepon" name="telepon" placeholder="08xxxxxxxxxx" required min="1" />
+            <span class="error-msg" id="err-telepon"></span>
+          </div>
+          <div class="form-group">
+            <label for="paket">Pilih Paket</label>
+            <select id="paket" name="paket" required>
+              <option value="">-- Pilih Paket --</option>
+              <option value="bali">Pesona Bali Eksklusif</option>
+              <option value="tokyo">Sakura Tokyo Journey</option>
+              <option value="swiss">Swiss Alpine Luxury</option>
+              <option value="custom">Paket Custom</option>
+            </select>
+            <span class="error-msg" id="err-paket"></span>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="tanggal">Tanggal Keberangkatan</label>
+            <input type="date" id="tanggal" name="tanggal" required />
+            <span class="error-msg" id="err-tanggal"></span>
+          </div>
+          <div class="form-group">
+            <label for="peserta">Jumlah Peserta</label>
+            <input type="number" id="peserta" name="peserta" placeholder="Min. 1 orang" required min="1" max="50" />
+            <span class="error-msg" id="err-peserta"></span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Preferensi Akomodasi</label>
+          <div class="radio-group">
+            <label class="radio-label">
+              <input type="radio" name="akomodasi" value="hotel" required /> Hotel Bintang 5
+            </label>
+            <label class="radio-label">
+              <input type="radio" name="akomodasi" value="villa" /> Private Villa
+            </label>
+            <label class="radio-label">
+              <input type="radio" name="akomodasi" value="resort" /> Luxury Resort
+            </label>
+          </div>
+          <span class="error-msg" id="err-akomodasi"></span>
+        </div>
+        <div class="form-group">
+          <label>Layanan Tambahan</label>
+          <div class="checkbox-group">
+            <label class="check-label"><input type="checkbox" name="layanan" value="transfer" /> Airport Transfer</label>
+            <label class="check-label"><input type="checkbox" name="layanan" value="guide" /> Pemandu Wisata</label>
+            <label class="check-label"><input type="checkbox" name="layanan" value="foto" /> Paket Fotografi</label>
+            <label class="check-label"><input type="checkbox" name="layanan" value="asuransi" /> Asuransi Perjalanan</label>
+          </div>
+        </div>
+        <div class="form-submit">
+          <button type="submit" class="btn btn-gold btn-submit" id="submitBtn">Kirim Pemesanan</button>
+        </div>
+        <div class="success-msg" id="successMsg">
+          ✓ Pemesanan berhasil dikirim! Tim kami akan menghubungi Anda segera.
+        </div>
+      </form>
+    </section>
+
+    <!-- DESTINASI DINAMIS -->
+    <section class="destinasi-section" id="destinasi">
+      <div class="section-header">
+        <span class="section-tag">Kelola Destinasi</span>
+        <h2 class="section-title">Daftar Destinasi</h2>
+        <p class="section-desc">Tambah atau hapus destinasi impian Anda secara langsung.</p>
+      </div>
+      <div class="add-item-form">
+        <div class="add-row">
+          <input type="text" id="inputNama" placeholder="Nama destinasi..." />
+          <input type="text" id="inputLokasi" placeholder="Lokasi (Negara)..." />
+          <input type="text" id="inputHarga" placeholder="Harga (contoh: Rp 5.000.000)..." />
+          <button class="btn btn-gold btn-add" id="btnTambah">+ Tambah</button>
+        </div>
+        <span class="error-msg" id="err-add"></span>
+      </div>
+      <div class="dest-list" id="destList"></div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" id="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="footer-logo">GoYuks</p>
+        <p class="footer-tagline">Merancang perjalanan,<br/>menciptakan kenangan.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="#paket">Paket Wisata</a></li>
+          <li><a href="#pesan">Pemesanan</a></li>
+          <li><a href="#destinasi">Destinasi</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Kontak</h4>
+        <p>info@GoYuks.id</p>
+        <p>+62 21 8888 9999</p>
+        <p>Jakarta, Indonesia</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 GoYuks Travel Agency. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
